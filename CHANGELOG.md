@@ -1,3 +1,13 @@
+## [1.10.1](https://github.com/victronenergy/venus-grafana/compare/1.10.0...1.10.1) (2026-12-15)
+
+### Bug Fixes
+
+* install bash in grafana image, 13.3.1 base dropped it ([8005524](https://github.com/victronenergy/venus-grafana/commit/80055245119c5155d6d753fac55a222500bd321f))
+* update grafana docker image from 13.2.4 to 13.2.5 ([3839b22](https://github.com/victronenergy/venus-grafana/commit/3839b22568d16fab38f7bbcb4bed6f3df9f3ea57))
+* update grafana docker image from 13.2.5 to 13.3.1 ([b4e39ec](https://github.com/victronenergy/venus-grafana/commit/b4e39ec760491fde320277bd36965e9fe7c3d1a9))
+* update grafana docker image from 13.3.1 to 13.3.2 ([e4782d0](https://github.com/victronenergy/venus-grafana/commit/e4782d0c1fba8d87b9a1c6a4b2897b969ea60c8d))
+* update grafana docker image from 13.3.2 to 13.4.0 ([85163e0](https://github.com/victronenergy/venus-grafana/commit/85163e0f903473af52a2bdf64f59bb6d0b491dd9))
+
 # [1.10.0](https://github.com/victronenergy/venus-grafana/compare/1.9.0...1.10.0) (2026-10-21)
 
 
